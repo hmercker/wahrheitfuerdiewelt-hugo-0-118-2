@@ -24,7 +24,7 @@ Hier nun eine Selektion bestimmter Themen die in diesen Botschaften behandelt we
 | [Der öffentliche Dienst Jesu](/judas-von-kerioth-botschaften/der-oeffentliche-dienst-jesu/)
 | [Die Sphären der Spirituellen Welt (Das Leben nach dem Tod)](/judas-von-kerioth-botschaften/die-sphaeren-der-spirituellen-welt-das-leben-nach-dem-tod/)
 | [Allgemeines zur Spiritualität](/judas-von-kerioth-botschaften/allgemeines-zur-spiritualtaet/)
-| [Kommentare zu den Herausforderungen der Medialität](/judas-von-kerioth-botschaften/kommentare-zu-den-herausvorderungen-der-medialitaet/)
+| [Kommentare zu den Herausforderungen der Medialität](/judas-von-kerioth-botschaften/kommentare-zu-den-herausforderungen-der-medialitaet/)
 | [Porträts der Apostel](/judas-von-kerioth-botschaften/portraets-der-apostel/)
 |
 
